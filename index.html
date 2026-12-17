@@ -1,0 +1,13 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>圣诞帽照相馆 · SnowCap</title><link rel="stylesheet" href="style.css">
+<body><canvas id="forest"></canvas><div id="snow"></div>
+<header><b><img src="60.webp" alt="">SnowCap</b><div><button id="flake" aria-pressed="true"><i>snow</i>飘雪<span></span></button><button id="tips"><i>help</i>使用帮助</button></div></header>
+<h1><em></em>圣诞帽照相馆<em></em></h1>
+<p class="lead">上传一张照片，戴上喜欢的圣诞帽</p>
+<main><section id="editor"><div id="stage"><canvas id="photo" tabindex="0" aria-label="照片编辑区，拖动帽子或用方向键微调"></canvas><small id="sample">示例照片</small><div id="msg" role="status"></div></div>
+<nav><button id="undo" title="撤销"><i>undo</i></button><button id="redo" title="重做"><i>redo</i></button><hr><button id="add"><i>plus</i>加一顶</button><button id="flip"><i>flip</i>翻转</button><button id="remove" title="删除选中帽子"><i>trash</i></button></nav>
+<button class="primary" id="upload"><i>upload</i><span>上传照片</span></button><input type="file" id="file" hidden accept="image/*"></section>
+<section id="catalog"><div class="title"><i>hat</i>圣诞帽衣橱<small>64 款</small><button id="random"><i>shuffle</i>随机试戴</button></div><div id="tabs"></div><div id="grid"></div><button class="primary" id="save"><i>download</i>保存图片</button></section></main>
+<footer><i>lock</i>照片仅在你的设备上处理，不会上传至服务器</footer>
+<dialog id="modal"><button id="close" aria-label="关闭">×</button><article id="help"><h2>使用帮助</h2><p>选择照片后，网站会自动为识别到的人脸戴帽。宠物、动漫头像或漏识别时，点「加一顶」手动添加。</p><p>点选帽子，拖动调整位置。拖动右下角手柄可同时缩放和旋转，也可以双指操作。点照片空白处隐藏手柄。</p><p>在衣橱中换款，或点「随机试戴」。多人合照可分别点选每顶帽子。选好后点「保存图片」下载。</p></article><article id="exportBox"><h2>保存图片</h2><canvas id="preview"></canvas><div id="formats"><button class="on">原图比例</button><button>方形头像</button></div><p id="hint"></p><button id="download" class="primary"><i>download</i>下载高清图片</button><img id="result" hidden alt="长按保存成图"></article></dialog>
+<script src="app.js"></script></body></html>
+
